@@ -90,7 +90,7 @@ export function Footer() {
         <p className="mt-4 text-center text-sm text-secondary-foreground/60">
           Conçu par{" "}
           <a
-            href="https://migueldevportofolio.vercel.app"
+            href="https://miguel-the-dev.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="text-accent hover:text-white transition-colors font-semibold"
