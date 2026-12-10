@@ -1,4 +1,5 @@
-import { Github, Instagram, Linkedin } from "lucide-react";
+import { Github } from "lucide-react";
+import { Link } from "wouter";
 
 export function Footer() {
   return (
@@ -30,11 +31,6 @@ export function Footer() {
           <div>
             <h4 className="text-white font-bold mb-6">Social</h4>
             <div className="flex gap-4">
-              {[Linkedin, Instagram].map((Icon, i) => (
-                <a key={i} href="#" className="w-10 h-10 rounded-full bg-card border border-border flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary hover:-translate-y-1 transition-all">
-                  <Icon className="w-5 h-5" />
-                </a>
-              ))}
               <a
                 href="https://github.com/DARK19SMITH/"
                 target="_blank"
@@ -83,8 +79,9 @@ export function Footer() {
             © 2025 Codexa Devlabs. Tous droits réservés.
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
-            <a href="#" className="hover:text-white transition-colors">Mentions légales</a>
-            <a href="#" className="hover:text-white transition-colors">Confidentialité</a>
+            <Link href="/mentions-legales" className="hover:text-white transition-colors">Mentions légales</Link>
+            <Link href="/confidentialite" className="hover:text-white transition-colors">Confidentialité</Link>
+            <Link href="/cgu" className="hover:text-white transition-colors">CGU</Link>
           </div>
         </div>
         <p className="mt-4 text-center text-sm text-secondary-foreground/60">

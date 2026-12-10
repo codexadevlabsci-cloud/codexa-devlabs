@@ -7,6 +7,9 @@ import Home from "@/pages/Home";
 import NotFound from "@/pages/not-found";
 import Login from "@/pages/admin/Login";
 import Dashboard from "@/pages/admin/Dashboard";
+import MentionsLegales from "@/pages/legal/MentionsLegales";
+import Confidentialite from "@/pages/legal/Confidentialite";
+import CGU from "@/pages/legal/CGU";
 import { useAuth } from "@/hooks/useAuth";
 
 function VisitTracker() {
@@ -38,6 +41,9 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/admin" component={AdminRoutes} />
       <Route path="/admin/dashboard" component={AdminRoutes} />
+      <Route path="/mentions-legales" component={MentionsLegales} />
+      <Route path="/confidentialite" component={Confidentialite} />
+      <Route path="/cgu" component={CGU} />
       <Route component={NotFound} />
     </Switch>
   );

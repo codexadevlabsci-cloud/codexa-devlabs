@@ -3,6 +3,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
 import { WhyUs } from "@/components/WhyUs";
+import { Founders } from "@/components/Founders";
 import { Portfolio } from "@/components/Portfolio";
 import { Process } from "@/components/Process";
 import { TechStack } from "@/components/TechStack";
@@ -24,6 +25,7 @@ export default function Home() {
         <Hero onOpenModal={openModal} />
         <Services />
         <WhyUs />
+        <Founders />
         <Portfolio />
         <Process />
         <TechStack />
