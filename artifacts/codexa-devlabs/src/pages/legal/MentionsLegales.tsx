@@ -11,7 +11,7 @@ export default function MentionsLegales() {
           web, mobile et solutions digitales basée en Côte d&apos;Ivoire.
         </p>
         <ul className="list-disc pl-6 space-y-1">
-          <li>Email : CodexaDevlabsCI-MJ@gmail.com</li>
+          <li>Email : codexadevlabsci@gmail.com</li>
           <li>Téléphone : +225 05 07 33 37 33</li>
           <li>GitHub : github.com/DARK19SMITH</li>
         </ul>

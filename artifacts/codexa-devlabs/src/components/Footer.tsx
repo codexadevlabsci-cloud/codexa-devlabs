@@ -44,10 +44,10 @@ export function Footer() {
               <p>
                 Email:{" "}
                 <a
-                  href="mailto:CodexaDevlabsCI-MJ@gmail.com"
+                  href="mailto:codexadevlabsci@gmail.com"
                   className="hover:text-white transition-colors"
                 >
-                  CodexaDevlabsCI-MJ@gmail.com
+                  codexadevlabsci@gmail.com
                 </a>
               </p>
               <p>

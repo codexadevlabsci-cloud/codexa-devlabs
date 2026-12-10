@@ -37,10 +37,10 @@ export default function Confidentialite() {
           Vous pouvez à tout moment demander l&apos;accès, la rectification ou la
           suppression de vos données personnelles en nous écrivant à{" "}
           <a
-            href="mailto:CodexaDevlabsCI-MJ@gmail.com"
+            href="mailto:codexadevlabsci@gmail.com"
             className="text-primary hover:underline"
           >
-            CodexaDevlabsCI-MJ@gmail.com
+            codexadevlabsci@gmail.com
           </a>
           .
         </p>

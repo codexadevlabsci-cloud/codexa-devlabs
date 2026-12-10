@@ -53,10 +53,10 @@ export function Contact() {
                   <span className="text-primary text-xl">@</span>
                 </div>
                 <a
-                  href="mailto:CodexaDevlabsCI-MJ@gmail.com"
+                  href="mailto:codexadevlabsci@gmail.com"
                   className="hover:text-white transition-colors"
                 >
-                  CodexaDevlabsCI-MJ@gmail.com
+                  codexadevlabsci@gmail.com
                 </a>
               </div>
             </div>
