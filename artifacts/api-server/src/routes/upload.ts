@@ -1,13 +1,18 @@
 import { Router, type IRouter } from "express";
 import multer from "multer";
+import os from "os";
 import path from "path";
 import { randomUUID } from "crypto";
 import { requireAuth } from "./auth";
 
 const router: IRouter = Router();
 
+const uploadDir = process.env.VERCEL
+  ? path.join(os.tmpdir(), "uploads")
+  : path.join(process.cwd(), "uploads");
+
 const storage = multer.diskStorage({
-  destination: path.join(process.cwd(), "uploads"),
+  destination: uploadDir,
   filename: (_req, file, cb) => {
     const ext = path.extname(file.originalname).toLowerCase();
     cb(null, `${randomUUID()}${ext}`);
