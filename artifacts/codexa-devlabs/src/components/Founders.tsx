@@ -12,8 +12,8 @@ const FOUNDERS: Founder[] = [
   {
     name: "Miguel Koffi",
     role: "Co-fondateur & Lead Developer",
-    bio: "Présentation à venir — en attente de ta bio et de ta photo.",
-    photoUrl: "",
+    bio: "Développeur Fullstack & Mobile avec une forte maîtrise de l'IA appliquée au développement et au pentest éthique pour concevoir des systèmes ultra-performants et nativement sécurisés à Abidjan.",
+    photoUrl: "/founders/miguel-koffi.jpg",
   },
   {
     name: "Associé Codexa",
